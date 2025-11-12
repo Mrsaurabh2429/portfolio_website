@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+
+  <!-- ===== CSS STYLE ===== -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #0e0e0e;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: #111;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 3rem;
+    }
+
+    .logo {
+      color: #00bcd4;
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #fff;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #00bcd4;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(135deg, #1a1a1a, #111);
+    }
+
+    .highlight {
+      color: #00bcd4;
+    }
+
+    .btn {
+      margin-top: 20px;
+      background: #00bcd4;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0097a7;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .skills .skill-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .skill-box div {
+      background: #222;
+      padding: 15px 25px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .skill-box div:hover {
+      background: #00bcd4;
+      color: #111;
+    }
+
+    .projects .project-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #1c1c1c;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      background: #00bcd4;
+      color: #111;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 400px;
+      margin: auto;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      outline: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">MyPortfolio</h2>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="hero">
+    <h1>Hi, I'm <span class="highlight">Saurabh</span></h1>
+    <p class="animated-text"></p>
+    <a href="#contact" class="btn">Hire Me</a>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a passionate web developer who loves creating interactive, clean, and user-friendly websites using modern technologies.
+    </p>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <div class="skill-box">
+      <div>HTML5</div>
+      <div>CSS3</div>
+      <div>JavaScript</div>
+      <div>React</div>
+      <div>Node.js</div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-list">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A personal website to showcase my work and skills.</p>
+      </div>
+      <div class="project-card">
+        <h3>Weather App</h3>
+        <p>Displays live weather data using API integration.</p>
+      </div>
+      <div class="project-card">
+        <h3>Todo List</h3>
+        <p>A responsive to-do list web app with local storage.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" rows="5"></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>©️ 2025 Saurabh | All Rights Reserved</p>
+  </footer>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    // Animated text effect
+    const text = document.querySelector(".animated-text");
+    const words = ["Web Developer", "Frontend Designer", "Tech Enthusiast"];
+    let i = 0;
+
+    function typeEffect() {
+      let word = words[i].split("");
+      let loopTyping = function () {
+        if (word.length > 0) {
+          text.innerHTML += word.shift();
+          setTimeout(loopTyping, 100);
+        } else {
+          setTimeout(deleteEffect, 1000);
+        }
+      };
+      loopTyping();
+    }
+
+    function deleteEffect() {
+      let word = words[i].split("");
+      let loopDeleting = function () {
+        if (word.length > 0) {
+          word.pop();
+          text.innerHTML = word.join("");
+          setTimeout(loopDeleting, 50);
+        } else {
+          i = (i + 1) % words.length;
+          setTimeout(typeEffect, 500);
+        }
+      };
+      loopDeleting();
+    }
+
+    typeEffect();
+  </script>
+</body>
+</html>
